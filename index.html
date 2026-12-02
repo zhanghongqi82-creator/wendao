@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>问道一生</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="mountains" aria-hidden="true">
+  <svg viewBox="0 0 1200 300" preserveAspectRatio="none">
+    <path d="M0 300 L0 190 Q120 110 220 170 T430 140 Q520 80 610 150 T820 120 Q930 60 1030 140 T1200 130 L1200 300Z" fill="var(--mtn1)"/>
+    <path d="M0 300 L0 240 Q160 180 300 230 T560 210 Q700 160 820 220 T1080 200 Q1150 190 1200 210 L1200 300Z" fill="var(--mtn2)"/>
+  </svg>
+</div>
+
+<!-- 标题 -->
+<section id="title" class="screen on">
+  <div class="title-wrap">
+    <div class="seal">问道</div>
+    <h1>问道一生</h1>
+    <p class="subtitle">三千七百年无人飞升　仙路断否，且以一生问之</p>
+    <div class="title-btns">
+      <button class="btn big" id="btn-start">入　世</button>
+      <button class="btn" id="btn-gallery">轮回图鉴</button>
+    </div>
+    <p class="meta-line" id="meta-line"></p>
+  </div>
+</section>
+
+<!-- 开局 -->
+<section id="create" class="screen">
+  <div class="panel create-panel">
+    <div class="steps" id="create-steps"></div>
+    <div id="create-body"></div>
+    <div class="create-nav">
+      <button class="btn ghost" id="btn-prev">上一步</button>
+      <button class="btn" id="btn-next">下一步</button>
+    </div>
+  </div>
+</section>
+
+<!-- 游戏 -->
+<section id="game" class="screen">
+  <div class="game-grid">
+    <aside class="panel side" id="side"></aside>
+    <main class="panel main">
+      <div class="log" id="log"></div>
+      <div class="actions" id="actions">
+        <div id="event-card" class="event-card hidden"></div>
+        <div class="year-btns" id="year-btns">
+          <button class="btn" id="btn-year">度过一年</button>
+          <button class="btn ghost" id="btn-ten">闭关十年</button>
+        </div>
+      </div>
+    </main>
+  </div>
+</section>
+
+<!-- 结局 -->
+<section id="ending" class="screen">
+  <div class="panel ending-panel" id="ending-body"></div>
+</section>
+
+<!-- 图鉴 -->
+<section id="gallery" class="screen">
+  <div class="panel gallery-panel">
+    <h2>轮回图鉴</h2>
+    <div id="gallery-body"></div>
+    <button class="btn" id="btn-gallery-back">返回</button>
+  </div>
+</section>
+
+<script src="js/engine.js"></script>
+<script src="js/data/races.js"></script>
+<script src="js/data/talents.js"></script>
+<script src="js/data/endings.js"></script>
+<script src="js/data/events_human.js"></script>
+<script src="js/data/events_common.js"></script>
+<script src="js/data/events_race.js"></script>
+<script src="js/data/romance.js"></script>
+<script src="js/data/romance_more.js"></script>
+<script src="js/data/events_world.js"></script>
+<script src="js/data/events_xianlu.js"></script>
+<script src="js/data/romance_final.js"></script>
+<script src="js/data/events_more.js"></script>
+<script src="js/data/romance_general.js"></script>
+<script src="js/data/event_rules.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>
